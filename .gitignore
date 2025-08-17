@@ -1,0 +1,52 @@
+# Dependências
+/node_modules
+
+# Build artifacts
+/dist
+
+# Arquivos de configuração e logs do npm/pnpm
+npm-debug.log*
+.pnpm-debug.log*
+
+# Variáveis de ambiente (se você usar um arquivo .env para configurar)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Outros arquivos gerados ou temporários
+.DS_Store
+*.log
+*.tmp
+*.swp
+
+# IDEs e editores de texto
+.vscode/
+.idea/
+
+# Arquivos de cache do Vite
+.vite/
+
+# Arquivos de cache do Expo (se você usou Expo CLI para iniciar o projeto)
+.expo/
+
+# Arquivos de cache do React Native (se você usou React Native CLI para iniciar o projeto)
+android/
+ios/
+
+# Arquivos de cache do Metro Bundler
+.rncache/
+
+# Arquivos de teste e cobertura
+/coverage
+
+# Arquivos de deploy (se você tiver algum script ou configuração específica de deploy)
+# /deploy
+
+# Arquivos de backup
+*.bak
+*.old
+
+# Arquivos de thumbnail gerados pelo sistema operacional
+Thumbs.db

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "1",
+    "name": "Pastel de Carne",
+    "description": "Delicioso pastel recheado com carne moída e temperos especiais.",
+    "price": 8.50,
+    "category": "Pastéis",
+    "image": "pastel_carne.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Pastel de Queijo",
+    "description": "Saboroso pastel com recheio cremoso de queijo mussarela.",
+    "price": 7.00,
+    "category": "Pastéis",
+    "image": "pastel_queijo.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Coca-Cola Lata",
+    "description": "Refrigerante Coca-Cola em lata 350ml.",
+    "price": 5.00,
+    "category": "Bebidas",
+    "image": "coca_cola.jpg"
+  },
+    {
+    "id": "4",
+    "name": "Guaraná Antarctica Lata",
+    "description": "Refrigerante Guarana em lata 350ml.",
+    "price": 5.00,
+    "category": "Bebidas",
+    "image": "guarana.jpg"
+  },
+     {
+    "id": "5",
+    "name": "Coca-Cola Lata",
+    "description": "Refrigerante Guarana em lata 350ml.",
+    "price": 5.00,
+    "category": "Bebidas",
+    "image": "fanta_uva.jpg"
+  },
+     {
+    "id": "6",
+    "name": "Fanta Laranja Lata",
+    "description": "Refrigerante Guarana em lata 350ml.",
+    "price": 5.00,
+    "category": "Bebidas",
+    "image": "fanta_laranja.png"
+  },
+    {
+    "id": "7",
+    "name": "Fanta Guaraná Lata",
+    "description": "Refrigerante Guarana em lata 350ml.",
+    "price": 5.00,
+    "category": "Bebidas",
+    "image": "fanta_guarana.png"
+  },
+  {
+    "id": "8",
+    "name": "Fanta Maracujá Lata",
+    "description": "Refrigerante Guarana em lata 350ml.",
+    "price": 5.00,
+    "category": "Bebidas",
+    "image": "fanta_maracuja.jpg"
+  },
+  {
+    "id": "9",
+    "name": "Brigadeiro",
+    "description": "Tradicional doce brasileiro de chocolate.",
+    "price": 3.50,
+    "category": "Doces",
+    "image": "brigadeiro.jpg"
+  },
+  {
+    "id": "10",
+    "name": "X-TUDO",
+    "description": "Com tudo que você tem direito .",
+    "price": 16.50,
+    "category": "Hambúrguer",
+    "image": "xtudo.jpg"
+  },
+  {
+    "id": "11",
+    "name": "X-BACON",
+    "description": "Queijo com muito bacon.",
+    "price": 13.50,
+    "category": "Hambúrguer",
+    "image": "xbacon.jpg"
+  },
+  {
+    "id": "12",
+    "name": "X-EGG",
+    "description": "Tradicional brasileiro com ovos.",
+    "price": 14.00,
+    "category": "Hambúrguer",
+    "image": "xegg.jpg"
+  },
+  {
+    "id": "13",
+    "name": "X-Picles",
+    "description": "Estilo americano com bacon e picles.",
+    "price": 11.50,
+    "category": "Hambúrguer",
+    "image": "xpicles.jpg"
+  }
+]
+
